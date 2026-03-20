@@ -1,1 +1,0 @@
-# exercicio-em-c
